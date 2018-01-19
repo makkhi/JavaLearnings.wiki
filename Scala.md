@@ -1,14 +1,11 @@
-Beginners
-Edit
-Lourning Journal - YouTube
-Edit
 
-Link  https://www.youtube.com/watch?v=DrSHCE7b9gQ&index=1&list=PLkz1SCf5iB4dZ2RNKCu7W9o2OtZweGY6x
-Elements of functional programming
-Edit
+# Scala tutorial - Beginners
+Source - Lourning Journal -  Link 
+ 
+## Elements of functional programming
 
 or answer of why to use functional programming
-1. Pure functions
+### 1. Pure functions
 Edit
 
 Example: Math.sqrt(Number) [Pseudo]
@@ -21,8 +18,7 @@ What is side effect ? = Math.sqrt does nothing else (even logging) than just cal
     Function doesn't modify the input value
     Function doesn't have any side effect.
 
-2. Referential transparency
-Edit
+### 2. Referential transparency
 
 A function is referential transparent if it's call can be replaced by the corresponding value without changing program behavior.
 
@@ -51,8 +47,7 @@ Why pure functions ?
         Memoization is caching of deterministic functions
     Can be Lazy
 
-3. First class and higher order function
-Edit
+### 3. First class and higher order function
 
 First class functions are functions which can be treated as 'value'
 
@@ -76,8 +71,8 @@ A function that does at least one of the following is higher order function
     Can take one or more functions as argument
     Returns a function as result
 
-4. Anonymous function
-Edit
+### 4. Anonymous function
+
 
 def trippler(i : Int): Int = {i*3}
 
