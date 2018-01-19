@@ -1,6 +1,6 @@
 
 # Scala tutorial - Beginners
-Source - Lourning Journal -  Link 
+Source - [Lourning Journal](https://www.youtube.com/channel/UC8OU1Tc1kxiI37uXBAbTX7A) Youtube channel 
  
 ## Elements of functional programming
 
