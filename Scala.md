@@ -110,9 +110,7 @@ def getFuncAnonymous(i : Int) = (i:Int) =>{
 
 range.map(getFuncAnonymous(10))
 
-Edit
-5. Immutability
-Edit
+### 5. Immutability
 
 Two types of variables. 'var' and 'val'. 'val' is immutable.
 
